@@ -1,4 +1,7 @@
 # promo_history & promo_new_batch - Data Dictionary
+This is a synthetic data. All companies, customers, and numbers in this data are not real.
+
+**Period**: history up to 30 September 2026, new_batch starting from October 2026
 
 **Intended grain:** one category in one outlet in one week/row.
 
